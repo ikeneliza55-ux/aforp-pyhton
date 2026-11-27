@@ -25,7 +25,7 @@ Installation, sous Linux ou WSL (uptime -p et ps --sort n'existent que sous Linu
     Au lab 3.5 seulement : pip install paramiko && pip freeze > requirements.txt
     Puis copier lab3.py à la racine du projet, à côté du dossier data/.
 
-Lab  Trous          Commandes de contrôle
+Lab  Trous          Commandes de contrôle!
 3.1  TODO 1 à 12    python lab3.py sysinfo | python -m json.tool
                     python lab3.py sysinfo --alert 1; echo "code=$?"               (code=1)
 3.2  TODO 13 à 16   mkdir -p /tmp/vieux-logs && cd /tmp/vieux-logs
@@ -36,7 +36,7 @@ Lab  Trous          Commandes de contrôle
                     python lab3.py health --env prod; echo "code=$?"               (db-prod KO, code=1)
                     docker start lab-db, puis relancer health                      (code=0)
 3.4  TODO 23 à 25   python lab3.py bench http://127.0.0.1:8000/slow                (8.0 s, puis 2.0 s)
-3.5  TODO 26 à 31   export OPS_SSH_PASSWORD=<mot de passe du formateur>
+3.5  TODO 26 à 31   export OPS_SSH_PASSWORD=ops-lab
                     python lab3.py ssh "hostname && uptime -p"                     (app01, app02, code=0)
                     unset OPS_SSH_PASSWORD; python lab3.py ssh hostname; echo "code=$?"    (code=2)
 
